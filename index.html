@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEO и контент — кейсы</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap');
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --border: #e8e4df;
+      --text: #1a1a1a;
+      --muted: #777068;
+      --accent: #2d5a8e;
+      --accent-light: #eef3f9;
+      --tag-bg: #f0ede8;
+      --tag-color: #5a5248;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .cases {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 24px 0;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 40px;
+      margin-bottom: 24px;
+    }
+
+    .case-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .case-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .case-badge {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 4px 12px;
+      border-radius: 20px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      letter-spacing: 0.03em;
+    }
+
+    .case-context {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .case-body {
+      margin-bottom: 24px;
+    }
+
+    .case-body-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .case-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .case-list li {
+      font-size: 14px;
+      color: var(--text);
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .case-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 5px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    .case-result {
+      background: var(--accent-light);
+      border-left: 3px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 6px 6px 0;
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .case-result strong {
+      font-weight: 600;
+      color: var(--accent);
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .case-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 20px;
+    }
+
+    .case-tag {
+      font-size: 11px;
+      color: var(--tag-color);
+      background: var(--tag-bg);
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    .footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .case-card {
+        padding: 28px 20px;
+      }
+
+      .case-header {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="cases">
+    <p class="section-label">Основные кейсы</p>
+
+    <!-- Case 1 -->
+    <div class="case-card">
+      <div class="case-header">
+        <h2 class="case-title">Борьба с каннибализацией запросов</h2>
+        <span class="case-badge">Техническое SEO</span>
+      </div>
+      <p class="case-context">При активном масштабировании контента (база выросла до 1100+ текстов) разные страницы начали конкурировать за одни и те же запросы — каннибализация в Яндексе выросла до 13%, что размывало позиции.</p>
+      <div class="case-body">
+        <p class="case-body-label">Что сделал</p>
+        <ul class="case-list">
+          <li>Вел технический аудит — метатеги, дубли title/description, дубли и отсутствие H1</li>
+          <li>Регулярно отслеживал индексацию страниц и страницы с ошибками 4xx/5xx, самостоятельно исправлял мелкие технические дефекты — битые ссылки, неверные классы, отсутствующие alt и target — без привлечения разработчика</li>
+          <li>Пересматривал семантику конфликтующих текстов, разводил запросы по разным страницам</li>
+        </ul>
+      </div>
+      <div class="case-result">
+        <strong>Результат</strong>
+        Каннибализация в Яндексе снизилась с пиковых 13% до 6–8%. После периода технической стабилизации средняя позиция в Яндексе улучшилась с ~75 до ~65–68 в конце 2025 года.
+      </div>
+      <div class="case-tags">
+        <span class="case-tag">Каннибализация</span>
+        <span class="case-tag">SEO-аудит</span>
+        <span class="case-tag">Семантика</span>
+      </div>
+    </div>
+
+    <!-- Case 2 -->
+    <div class="case-card">
+      <div class="case-header">
+        <h2 class="case-title">Устранение дублей title</h2>
+        <span class="case-badge">Техническое SEO</span>
+      </div>
+      <p class="case-context">При росте объема контента (база свыше 1100 текстов — каталог, статьи, интервью, ИИ-раздел) дубли title мешали индексации и размывали релевантность страниц — в пике их число доходило до 1452.</p>
+      <div class="case-body">
+        <p class="case-body-label">Что сделал</p>
+        <ul class="case-list">
+          <li>Вел регулярный технический аудит метатегов по всему сайту</li>
+          <li>Находил и устранял дубли title</li>
+          <li>Отслеживал появление новых дублей при публикации контента</li>
+        </ul>
+      </div>
+      <div class="case-result">
+        <strong>Результат</strong>
+        Дубли title полностью устранены и держались на нулевой отметке на протяжении полутора лет — с июля 2024 по январь 2026.
+      </div>
+      <div class="case-tags">
+        <span class="case-tag">SEO-аудит</span>
+        <span class="case-tag">Метатеги</span>
+        <span class="case-tag">Индексация</span>
+      </div>
+    </div>
+
+    <!-- Case 3 -->
+    <div class="case-card">
+      <div class="case-header">
+        <h2 class="case-title">Рост трафика на ИИ-справочник в 60 раз</h2>
+        <span class="case-badge">Контент-маркетинг</span>
+      </div>
+      <p class="case-context">Запущен новый раздел контента — справочник по медицинским темам с использованием ИИ для подготовки текстов. Нужно было нарастить его видимость в поиске с нуля.</p>
+      <div class="case-body">
+        <p class="case-body-label">Что сделал</p>
+        <ul class="case-list">
+          <li>Писал тексты для раздела совместно с командой авторов</li>
+          <li>Следил за технической оптимизацией страниц — метатеги, индексация, внутренние ссылки</li>
+        </ul>
+      </div>
+      <div class="case-result">
+        <strong>Результат</strong>
+        Трафик на раздел вырос с 175 визитов в месяц (январь 2024) до 10 461 визитов (март 2026) — рост в 60 раз за два года.
+      </div>
+      <div class="case-tags">
+        <span class="case-tag">Контент-маркетинг</span>
+        <span class="case-tag">SEO-трафик</span>
+        <span class="case-tag">Рост раздела с нуля</span>
+      </div>
+    </div>
+
+    <!-- Case 4 -->
+    <div class="case-card">
+      <div class="case-header">
+        <h2 class="case-title">Внутренняя перелинковка</h2>
+        <span class="case-badge">Структура сайта</span>
+      </div>
+      <p class="case-context">Большой объем контента требовал системной внутренней перелинковки для улучшения индексации и распределения веса страниц.</p>
+      <div class="case-body">
+        <p class="case-body-label">Что сделал</p>
+        <ul class="case-list">
+          <li>Отслеживал и наращивал количество текстов с внутренними ссылками на постоянной основе</li>
+        </ul>
+      </div>
+      <div class="case-result">
+        <strong>Результат</strong>
+        Количество текстов с внутренними ссылками выросло с 386 до 936 — в 2,4 раза за год.
+      </div>
+      <div class="case-tags">
+        <span class="case-tag">Внутренняя перелинковка</span>
+        <span class="case-tag">Техническое SEO</span>
+      </div>
+    </div>
+
+    <!-- Case 5 -->
+    <div class="case-card">
+      <div class="case-header">
+        <h2 class="case-title">Переписывание сниппетов на основе анализа конкурентов</h2>
+        <span class="case-badge">CTR-оптимизация</span>
+      </div>
+      <p class="case-context">Тексты с шаблонными или нерелевантными тайтлами и дескрипшенами получали меньше переходов из поисковой выдачи и медленнее набирали позиции, даже при хорошем содержании самого текста.</p>
+      <div class="case-body">
+        <p class="case-body-label">Что сделал</p>
+        <ul class="case-list">
+          <li>Анализировал сниппеты конкурентов из топ выдачи Яндекса и Google по целевому запросу</li>
+          <li>На основе этого переписывал тайтл и дескрипшен — убирал служебные слова, делал формулировку точнее</li>
+        </ul>
+      </div>
+      <div class="case-result">
+        <strong>Результат</strong>
+        На одном из текстов позиция в Яндексе улучшилась с ~85–90 до 30–50 после смены тайтла и дескрипшена по этой методике. Метод применялся системно на десятках текстов, с разной эффективностью в зависимости от конкуренции по запросу.
+      </div>
+      <div class="case-tags">
+        <span class="case-tag">CTR-оптимизация</span>
+        <span class="case-tag">Анализ конкурентов</span>
+        <span class="case-tag">Сниппеты</span>
+      </div>
+    </div>
+
+    <!-- Case 6 -->
+    <div class="case-card">
+      <div class="case-header">
+        <h2 class="case-title">Гибрид журналистики и SEO в разделе интервью</h2>
+        <span class="case-badge">Контент-формат</span>
+      </div>
+      <p class="case-context">Раздел интервью с приглашенными врачами-экспертами — экспертный контент, который должен одновременно быть живым текстом и хорошо ранжируемой SEO-страницей. Все 120 интервью на платформе провел лично — других специалистов с навыком интервьюера в команде не было.</p>
+      <div class="case-body">
+        <p class="case-body-label">Что сделал</p>
+        <ul class="case-list">
+          <li>Проводил интервью с врачами, используя опыт интервьюера из журналистской практики — выстраивал разговор, получал содержательные ответы, сохранял живую речь эксперта</li>
+          <li>Адаптировал готовый материал под SEO-структуру — заголовки с ключевыми словами, логичные разделы — без потери естественности текста</li>
+        </ul>
+      </div>
+      <div class="case-result">
+        <strong>Результат</strong>
+        Полноценный раздел сайта из 120 интервью, сочетающий журналистский подход и SEO-оптимизацию. Раздел: <a href="https://russianhospitals.ru/intervyu-s-doktorom" style="color: var(--accent);">russianhospitals.ru/intervyu-s-doktorom</a>
+      </div>
+      <div class="case-tags">
+        <span class="case-tag">Журналистика</span>
+        <span class="case-tag">Экспертный контент</span>
+        <span class="case-tag">Интервью</span>
+        <span class="case-tag">Гибридный формат</span>
+      </div>
+    </div>
+
+  </main>
+
+  <section class="cases" style="padding-top: 8px;">
+    <p class="section-label">Инструменты и технологии</p>
+    <div class="case-card" style="padding: 28px 40px;">
+      <div class="case-tags" style="margin-top: 0;">
+        <span class="case-tag">HTML</span>
+        <span class="case-tag">CSS</span>
+        <span class="case-tag">Bootstrap</span>
+        <span class="case-tag">БЭМ</span>
+        <span class="case-tag">Grid</span>
+        <span class="case-tag">Flexbox</span>
+        <span class="case-tag">Яндекс.Метрика</span>
+        <span class="case-tag">Google Analytics</span>
+        <span class="case-tag">Яндекс.Вебмастер</span>
+        <span class="case-tag">Google Search Console</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>SEO и контент-маркетинг</p>
+  </footer>
+
+</body>
+</html>
